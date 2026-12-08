@@ -1,0 +1,11 @@
+email_subject,supplier_name,trn,invoice_number,invoice_date,amount,vat,total,vat_ok,total_ok,status,reason,checked_at
+SAMPLE invoice 02,Sharjah Packaging Supplies FZE,100345678900003,INV-2042,2026-11-04,5400,270,5670,TRUE,TRUE,passed,All checks passed,"08/12/2026, 8:28:51"
+SAMPLE invoice 09,Sharjah Packaging Supplies FZE,100345678900003,INV-2042,2026-11-23,5400,270,5670,TRUE,TRUE,needs_review,"Duplicate invoice number INV-2042 for this supplier, already logged as passed on 08/12/2026, 08:28:51","08/12/2026, 8:28:51"
+SAMPLE invoice 01,Al Barsha Fresh Foods LLC,100234567800003,INV-1001,2026-11-02,2000,100,2100,TRUE,TRUE,passed,All checks passed,"08/12/2026, 8:36:51"
+SAMPLE invoice 03,Jebel Ali Cleaning Co LLC,100456789000003,INV-0317,2026-11-05,1250,62.5,1312.5,TRUE,TRUE,passed,All checks passed,"08/12/2026, 8:36:51"
+SAMPLE invoice 04,Deira Office Furniture LLC,100567890100003,INV-7788,2026-11-09,4000,240,4240,FALSE,TRUE,needs_review,VAT is 240.00 but 5% of 4000.00 is 200.00,"08/12/2026, 8:36:51"
+SAMPLE invoice 05,Marina Dairy Trading LLC,100678901200003,INV-5510,2026-11-11,860.5,43.03,903.53,TRUE,TRUE,passed,All checks passed,"08/12/2026, 8:36:51"
+SAMPLE invoice 06,,,,,,,,,,needs_review,Could not read: the AI answer was not valid.,"08/12/2026, 8:37:54"
+SAMPLE invoice 07,Dubai Hills Beverages LLC,100890123400003,INV-3306,2026-11-16,7500,375,7900,TRUE,FALSE,needs_review,Total is 7900.00 but amount plus VAT is 7875.00,"08/12/2026, 8:37:54"
+SAMPLE invoice 08,Al Quoz Hardware Trading LLC,100901234500003,INV-8120,2026-11-18,980,49,1029,TRUE,TRUE,passed,All checks passed,"08/12/2026, 8:37:54"
+SAMPLE invoice 10,Abu Dhabi Uniform Works LLC,101012345600003,INV-6671,2026-11-25,2210,110.5,2320.5,TRUE,TRUE,passed,All checks passed,"08/12/2026, 8:37:54"

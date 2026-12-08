@@ -1,0 +1,15 @@
+{
+  "note": "SAMPLE data. Both files should end in Needs review with a 'Could not read' reason.",
+  "files": [
+    {
+      "file": "scan_invoice.pdf",
+      "kind": "scan_no_text",
+      "expected_result": "fail"
+    },
+    {
+      "file": "broken_invoice.pdf",
+      "kind": "broken_file",
+      "expected_result": "fail"
+    }
+  ]
+}

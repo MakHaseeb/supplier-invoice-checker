@@ -1,0 +1,6 @@
+An invoice needs a person to look at it.
+
+Supplier: {{ $json.supplier_name }}
+Invoice number: {{ $json.invoice_number }}
+Reason: {{ $json.reason }}
+Original email subject: {{ $json.email_subject }}

@@ -1,0 +1,138 @@
+{
+  "totals": {
+    "decisions": 9,
+    "fields": 63,
+    "reasons": 9,
+    "extras": 0
+  },
+  "invoices": [
+    {
+      "invoice": "01",
+      "kind": "clean",
+      "found": true,
+      "rows_in_csv": 1,
+      "decision_ok": true,
+      "fields_ok": 7,
+      "wrong_fields": [],
+      "reason_ok": true,
+      "reason": "All checks passed"
+    },
+    {
+      "invoice": "02",
+      "kind": "clean",
+      "found": true,
+      "rows_in_csv": 1,
+      "decision_ok": true,
+      "fields_ok": 7,
+      "wrong_fields": [],
+      "reason_ok": true,
+      "reason": "All checks passed"
+    },
+    {
+      "invoice": "03",
+      "kind": "clean",
+      "found": true,
+      "rows_in_csv": 1,
+      "decision_ok": true,
+      "fields_ok": 7,
+      "wrong_fields": [],
+      "reason_ok": true,
+      "reason": "All checks passed"
+    },
+    {
+      "invoice": "04",
+      "kind": "wrong_vat",
+      "found": true,
+      "rows_in_csv": 1,
+      "decision_ok": true,
+      "fields_ok": 7,
+      "wrong_fields": [],
+      "reason_ok": true,
+      "reason": "VAT is 240.00 but 5% of 4000.00 is 200.00"
+    },
+    {
+      "invoice": "05",
+      "kind": "clean",
+      "found": true,
+      "rows_in_csv": 1,
+      "decision_ok": true,
+      "fields_ok": 7,
+      "wrong_fields": [],
+      "reason_ok": true,
+      "reason": "All checks passed"
+    },
+    {
+      "invoice": "06",
+      "kind": "clean",
+      "found": true,
+      "rows_in_csv": 1,
+      "decision_ok": false,
+      "fields_ok": 0,
+      "wrong_fields": [
+        "supplier_name",
+        "trn",
+        "invoice_number",
+        "invoice_date",
+        "amount",
+        "vat",
+        "total"
+      ],
+      "reason_ok": false,
+      "reason": "Could not read: the AI answer was not valid."
+    },
+    {
+      "invoice": "07",
+      "kind": "wrong_total",
+      "found": true,
+      "rows_in_csv": 1,
+      "decision_ok": true,
+      "fields_ok": 7,
+      "wrong_fields": [],
+      "reason_ok": true,
+      "reason": "Total is 7900.00 but amount plus VAT is 7875.00"
+    },
+    {
+      "invoice": "08",
+      "kind": "clean",
+      "found": true,
+      "rows_in_csv": 1,
+      "decision_ok": true,
+      "fields_ok": 7,
+      "wrong_fields": [],
+      "reason_ok": true,
+      "reason": "All checks passed"
+    },
+    {
+      "invoice": "09",
+      "kind": "duplicate_invoice_number",
+      "found": true,
+      "rows_in_csv": 1,
+      "decision_ok": true,
+      "fields_ok": 7,
+      "wrong_fields": [],
+      "reason_ok": true,
+      "reason": "Duplicate invoice number INV-2042 for this supplier, already logged as passed on 08/12/2026, 08:28:51"
+    },
+    {
+      "invoice": "10",
+      "kind": "clean",
+      "found": true,
+      "rows_in_csv": 1,
+      "decision_ok": true,
+      "fields_ok": 7,
+      "wrong_fields": [],
+      "reason_ok": true,
+      "reason": "All checks passed"
+    }
+  ],
+  "extra": [
+    {
+      "file": "scan",
+      "found": false
+    },
+    {
+      "file": "broken",
+      "found": false
+    }
+  ]
+}
